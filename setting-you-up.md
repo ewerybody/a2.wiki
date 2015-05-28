@@ -18,6 +18,7 @@ This started with PySide and runs very fine so far. If we are happy with it and 
 ## Editing tools
 ### Python Framework
 We recommend **PyDev**
+
 1. Download [Eclipse](http://www.eclipse.org/downloads/)
 2. Help --> Install New Software --> Install Package from `http://pydev.org/updates` ([official page](http://pydev.org/manual_101_install.html))
 > Prerequirements:  
