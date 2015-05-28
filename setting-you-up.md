@@ -21,11 +21,13 @@ We recommend **PyDev**
 
 1. Download [Eclipse](http://www.eclipse.org/downloads/)
 2. Help --> Install New Software --> Install Package from `http://pydev.org/updates` ([official page](http://pydev.org/manual_101_install.html))
+
 > Prerequirements:  
 * [Java > 7](http://www.java.com/en/download/manual.jsp)
 * [Python 3.x](https://www.python.org/)
 
 ### AutoHotKey scripts
 Any kind of text editor will do, yet we recommend in descending order:
+
 * [SciTE4AutoHotkey](http://fincs.ahk4.net/scite4ahk/)
 * [Notepad++](https://notepad-plus-plus.org/download) (Lexer can be found [here](http://ahkscript.org/boards/viewtopic.php?f=7&t=50))
