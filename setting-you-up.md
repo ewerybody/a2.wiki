@@ -1,4 +1,4 @@
-## How to get ahold of the project
+## How to get the project
 > Currently a2 is written with Eclipse and PyDev. I'll cover how to get those and how to set up at a later point. For now that should be up to you which IDE you use. Just make sure you have the following:
 
 * a git [client](https://windows.github.com/)
