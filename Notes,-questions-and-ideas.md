@@ -1,6 +1,6 @@
 * python framework to have api
       Allow ahk to change settings of self or other
-* provide settings in modulo folder
+* provide settings in module folder
   + simpler for ahk module dev
   + avoid overblown file
   + .ahk vs .json
