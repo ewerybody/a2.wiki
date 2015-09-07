@@ -1,6 +1,6 @@
 # Welcome to the a2 wiki!
 
-a2 is the wannabe new [ac'tivAid](https://duckduckgo.com/?q=ac%27tivAid)! Still an [Autohotkey](http://ahkscript.org/) script managing and developing framework.<br>
+a2 is the wannabe new [ac'tivAid](http://www.heise.de/ct/projekte/Windows-weitergedacht-ac-tivAid-284115.html)! Still an [Autohotkey](http://ahkscript.org/) script managing and developing framework.<br>
 It's in early development but there are a couple nice things already. 
 
 ### main goals
