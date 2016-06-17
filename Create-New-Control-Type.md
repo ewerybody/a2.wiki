@@ -25,5 +25,9 @@ Creating new control elements should be much easier as it currently is. To also 
     * use `self.check_new_name()` to make it create a new unique internal name based upon the **module name** and **ctrlType** value
     * use `self.connect_cfg_controls(self.ui)`
 3. in `a2ctrl.__init__.py`
-  * enlist your classes in `draw_classes` and `edit_classes` at the bottom of the file
+  * enlist your control module in the imports at the bottom of the file
+  * enlist your classes in `draw_classes` and `edit_classes` at the bottom of the file so they can be drawn in the according mode.
+  * enlist you ui-module in the `ui_modules`-list so it's automatically re-compiled if you made any changes in QDesigner.
   * enlist your icons in `Icons` class
+4. in `a2mod.py`
+  * make sure your control type is listed in the `VALUE_MAP`
