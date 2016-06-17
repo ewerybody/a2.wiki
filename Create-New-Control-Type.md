@@ -30,4 +30,4 @@ Creating new control elements should be much easier as it currently is. To also 
   * enlist you ui-module in the `ui_modules`-list so it's automatically re-compiled if you made any changes in QDesigner.
   * enlist your icons in `Icons` class
 4. in `a2mod.py`
-  * make sure your control type is listed in the `VALUE_MAP`
+  * make sure your control type is listed in the `VALUE_MAP` so that it's value is automatically written to the database or removed from there if it was reset to default.
