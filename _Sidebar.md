@@ -5,7 +5,8 @@ modules:
 * [[winr|winr]]
 
 developing:
-* [[Edit Hotkey Control|Edit Hotkey Control]]
+* [[Edit Hotkey widget|Edit Hotkey widget]]
+* [[Edit Path widget|Edit Path widget]]
 * [[EditCtrls|EditCtrls]]
 * [[Create New Control Type|Create New Control Type]]
 
