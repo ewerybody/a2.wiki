@@ -7,6 +7,8 @@
 * [PySide](http://qt-project.org/wiki/PySide) - just get it via `easy_install PySide` or probably `pip install PySide` [see](https://pypi.python.org/pypi/PySide#installing-pyside-on-a-windows-system)  
 _for windows 10, use `python -m pip install pyside`_
 
+> alternative `pip install PySide --only-binary :all:`
+
 ### Why Python 3.x?
 Well there is no reason for such a new project to regard some legacy concerns and go Python 2.7...
 
