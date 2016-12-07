@@ -9,7 +9,8 @@ Clone the repo and install dependencies (_Assuming `c:\python34` is your python 
 ```shell
 git clone https://github.com/ewerybody/a2.git --recursive
 cd a2
-c:\python34\Scripts\pip install --only-binary :all: -r requirements.txt
+c:\python34\Scripts\pip install -r req1.txt
+c:\python34\Scripts\pip install -r req2.txt
 ```
 
 ### Why Python 3.x?
