@@ -13,6 +13,8 @@ c:\python34\Scripts\pip install -r req1.txt
 c:\python34\Scripts\pip install -r req2.txt
 ```
 
+**make sure to add the path to the python.exe file into the `settings\a2_settings.ahk` file**
+
 ### Why Python 3.x?
 Well there is no reason for such a new project to regard some legacy concerns and go Python 2.7...
 
