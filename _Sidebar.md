@@ -5,9 +5,10 @@ modules:
 * [[winr|winr]]
 
 developing:
+* a2 elements:
+  * [[Hotkey|Hotkey element]]
+  * [[Path|Path element]]
 * [[Creating Modules|Creating Modules]]
-* [[Edit Hotkey widget|Edit Hotkey widget]]
-* [[Edit Path widget|Edit Path widget]]
 * [[EditCtrls|EditCtrls]]
 * [[Create New Control Type|Create New Control Type]]
 
