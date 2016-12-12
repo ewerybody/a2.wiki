@@ -8,6 +8,7 @@ developing:
 * a2 elements:
   * [[Hotkey|Hotkey element]]
   * [[Path|Path element]]
+  * [[Button|Button element]]
 * [[Creating Modules|Creating Modules]]
 * [[EditCtrls|EditCtrls]]
 * [[Create New Control Type|Create New Control Type]]
