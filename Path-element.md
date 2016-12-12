@@ -1,4 +1,4 @@
-The **Path** widget is to store a directory or file location.
+The **Path** element is to store a directory or file location.
 
 when in **file** mode you can change 2 additional things:
 * **save mode**
