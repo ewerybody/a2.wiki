@@ -2,11 +2,11 @@ Modules in a2 have various aspects. There is the functionality provided by the a
 
 The user interface is composed of "Elements". For the most common tasks there is a range of such elements built into a2 right away:
 
-* Hotkey
+* [[Hotkey|Hotkey element]]
 * Variables
-  * String, CheckBox (bool), Number (int/float), Path (file/folder)
+  * String, CheckBox (bool), Number (int/float), [[Path|Path element]] (file/folder)
 * Include
-* Button
+* [[Button|Button element]]
 * Label
 * GroupBox
 
