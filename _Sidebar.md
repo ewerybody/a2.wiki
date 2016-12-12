@@ -1,4 +1,4 @@
-[[home|a2 documentation]]  
+[[a2 documentation|home]]  
 [[setting you up|setting you up]]
 
 modules:
