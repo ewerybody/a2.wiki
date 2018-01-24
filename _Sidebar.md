@@ -1,8 +1,7 @@
 [[a2 documentation|home]]  
 [[setting you up|setting you up]]
 
-modules:
-* [[winr|winr]]
+[a2.modules](https://github.com/ewerybody/a2.modules/wiki)
 
 developing:
 * a2 elements:
