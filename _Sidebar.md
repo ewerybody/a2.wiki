@@ -12,5 +12,6 @@ developing:
 * [[EditCtrls|EditCtrls]]
 * [[Create New Control Type|Create New Control Type]]
 
-[[notes, questions, ideas ...|notes, questions, ideas ...]]  
-[[license|license]]
+[[notes, questions, ideas ...|notes, questions, ideas ...]]<br>
+[[license|license]]<br>
+[[a2 security concerns]]
