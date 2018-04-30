@@ -1,4 +1,4 @@
-The Button element lets you put some python code thats executed when the user presses the button in you modules user interface.
+The Button element lets you put some **python **code thats executed when the user presses the button in you modules user interface.
 
 The code snippet actually has access to the whole python environment. To see whats available make sure you see Python console output and put a snippet like:
 
