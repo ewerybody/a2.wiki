@@ -3,6 +3,8 @@
 
 [a2.modules](https://github.com/ewerybody/a2.modules/wiki)
 
+[[Scope-Setup]]
+
 developing:
 * a2 elements:
   * [[Hotkey|Hotkey element]]
