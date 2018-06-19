@@ -1,8 +1,8 @@
 ## How to get the project
-> a2 is partly written in Python 3.4 and Autohotkey. I'll cover how to get a special IDE and how to set up at a later point. For now that should be up to you which Python IDE you use. Just make sure you have the following:
+> a2 is partly written in Python 3.6 and Autohotkey. I'll cover how to get a special IDE and how to set up at a later point. For now that should be up to you which Python IDE you use. Just make sure you have the following:
 
 * a git [client](https://windows.github.com/)
-* [Python 3.4](https://www.python.org/) (currently nothing but **specifically** Python 3.4 is supported)
+* [Python 3.6](https://www.python.org/downloads/release/python-365/) (select from the Windows x86-64 ones. [The web one](https://www.python.org/ftp/python/3.6.5/python-3.6.5-amd64-webinstall.exe) is just fine)
 
 ### Init:
 Clone the repo and install dependencies (_Assuming `c:\python34` is your python installion directory_):  
@@ -15,19 +15,25 @@ Click the **Clone or download** button on [the a2 github homepage](https://githu
 
 ```shell
 git clone https://github.com/ewerybody/a2.git --recursive
-cd a2
-c:\python34\Scripts\pip install -r req1.txt
-c:\python34\Scripts\pip install -r req2.txt
+```
+### Python Requirements:
+
+For as long as they are not in Py package index where you can simply go `pip install PySide2` please just copy/paste the line to the commandline in your Python 3.6/scripts folder:
+
+```
+pip install --index-url=https://download.qt.io/official_releases/QtForPython/ pyside2
 ```
 
+If you want to make **packages**. You also need:
+
+```
+pip install PyInstaller
+```
+
+If you **have multiple Python versions** installed **and** the 3.6 one is not available through the `PATH` environment variable:  
 **make sure to add the path to the python.exe file into the `settings\a2_settings.ahk` file**
 
-### Why Python 3.4?
-Well there is no reason for such a new project to regard some legacy concerns and go Python 2.7
-Unfortunately since PySide2 is in heavy development. PySides development stalled a bit and it does not easily work with 3.5 and PySide2 is not in super usable condition at the time.
-
-### Why no PyQt5?
-This started with PySide and runs very fine so far. If we are happy with it and see the need to port to Qt5 ... well why not? So far I'll stick to PySide.
+> (The `req.txt` files have been removed because it seemed impossible to make the tech preview of PySide2 available like this.)
 
 ## Editing tools
 ### Python Framework
