@@ -9,4 +9,10 @@ Note: when downloaded through a2 <kbd>Add Source</kbd> a new packages modules ar
 After all this  project is first and foremost about convenience, fun, automation and learning. It is aimed at experienced users and is in active development so there are very likely bugs and design mistakes.
 Security can probably be improved: For constructive suggestions we will be super grateful and implement them asap.
 
-`WIP`
+Now that we got some 3rd party testing rolling: There is actually a security section! See:
+> https://app.codacy.com/app/ewerybody/a2/security#
+
+Yea, there are some things popping up! But the nature of this project is rooted in all of these:
+* use of **`subprocess`** - With an app dealing with different processes, starting/removing some its inevitable to use subprocess. This always happens with the same (by default low) privileges.
+* use of **`exec`** - One can execute python code on Button elements and "local elements" can also have custom python widgets. Either way: one could write those to imported modules but then the code would be much more bloated and just as potentially insecure.
+* use of **`request.urlopen`** - Well, you can update things over the internet. It would be pretty shitty if you couldn't. You are warned though.
