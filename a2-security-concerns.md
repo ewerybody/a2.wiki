@@ -16,3 +16,5 @@ Yea, there are some things popping up! But the nature of this project is rooted 
 * use of **`subprocess`** - With an app dealing with different processes, starting/removing some its inevitable to use subprocess. This always happens with the same (by default low) privileges.
 * use of **`exec`** - One can execute python code on Button elements and "local elements" can also have custom python widgets. Either way: one could write those to imported modules but then the code would be much more bloated and just as potentially insecure.
 * use of **`request.urlopen`** - Well, you can update things over the internet. It would be pretty shitty if you couldn't. You are warned though.
+
+another good read: [hackernoon.com/10-common-security-gotchas-in-python...](https://hackernoon.com/10-common-security-gotchas-in-python-and-how-to-avoid-them-e19fbe265e03)
