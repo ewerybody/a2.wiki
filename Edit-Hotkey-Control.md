@@ -1,0 +1,1 @@
+https://autohotkey.com/docs/Hotkeys.htm
