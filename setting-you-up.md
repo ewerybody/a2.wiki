@@ -1,11 +1,11 @@
 ## How to get the project
-> a2 is partly written in Python 3.6 and Autohotkey. I'll cover how to get a special IDE and how to set up at a later point. For now that should be up to you which Python IDE you use. Just make sure you have the following:
+> a2 is written in Python 3 and Autohotkey. I'll cover how to get a special IDE and how to set up at a later point. For now that should be up to you which Python IDE you use. Just make sure you have the following:
 
-* a git [client](https://windows.github.com/)
-* [Python 3.6](https://www.python.org/downloads/release/python-365/) (select from the Windows x86-64 ones. [The web one](https://www.python.org/ftp/python/3.6.5/python-3.6.5-amd64-webinstall.exe) is just fine)
+* [a git](https://gitkraken.com/download/windows64) [client](https://windows.github.com/)
+* [Python 3.5-3.7](https://www.python.org/downloads) (select from the Windows x86-64 ones. [The web one](https://python.org/ftp/python/3.7.0/python-3.7.0-amd64-webinstall.exe) is just fine)
 
 ### Init:
-Clone the repo and install dependencies (_Assuming `c:\python34` is your python installion directory_):  
+Clone the repo and install dependencies:
 
 * With GitHub for Windows installed:
 
