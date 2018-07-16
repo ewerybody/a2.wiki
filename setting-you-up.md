@@ -2,7 +2,7 @@
 > a2 is written in Python 3 and Autohotkey. I'll cover how to get a special IDE and how to set up at a later point. For now that should be up to you which Python IDE you use. Just make sure you have the following:
 
 * [a git](https://gitkraken.com/download/windows64) [client](https://windows.github.com/)
-* [Python 3.5-3.7](https://www.python.org/downloads) (select from the Windows x86-64 ones. [The web one](https://python.org/ftp/python/3.7.0/python-3.7.0-amd64-webinstall.exe) is just fine)
+* [Python 3.6-3.7](https://www.python.org/downloads) (select from the Windows x86-64 ones. [The web one](https://python.org/ftp/python/3.7.0/python-3.7.0-amd64-webinstall.exe) is just fine)
 
 ### Init:
 Clone the repo and install dependencies:
@@ -18,7 +18,7 @@ git clone https://github.com/ewerybody/a2.git --recursive
 ```
 ### Python Requirements:
 
-For as long as they are not in Py package index where you can simply go `pip install PySide2` please just copy/paste the line to the commandline in your Python 3.6/scripts folder:
+For as long as they are not in Py package index where you can simply go `pip install PySide2` please just copy/paste the line to the commandline in your Python 3.6 or 3.7/Scripts folder:
 
 ```
 pip install --index-url=https://download.qt.io/official_releases/QtForPython/ pyside2
