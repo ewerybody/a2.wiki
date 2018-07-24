@@ -18,10 +18,10 @@ git clone https://github.com/ewerybody/a2.git --recursive
 ```
 ### Python Requirements:
 
-For as long as they are not in Py package index where you can simply go `pip install PySide2` please just copy/paste the line to the commandline in your Python 3.6 or 3.7/Scripts folder:
+On the commandline in your Python 3.6 or 3.7/Scripts folder:
 
 ```
-pip install --index-url=https://download.qt.io/official_releases/QtForPython/ pyside2
+pip install PySide2
 ```
 
 If you want to make **packages**. You also need:
