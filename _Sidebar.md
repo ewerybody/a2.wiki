@@ -10,6 +10,7 @@ developing:
   * [[Hotkey|Hotkey element]]
   * [[Path|Path element]]
   * [[Button|Button element]]
+* [[Module Packages]]
 * [[Creating Modules|Creating Modules]]
 * [[EditCtrls|EditCtrls]]
 * [[Create New Control Type|Create New Control Type]]
