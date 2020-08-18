@@ -2,7 +2,7 @@
 > a2 is written in Python 3 and Autohotkey. I'll cover how to get a special IDE and how to set up at a later point. For now that should be up to you which Python IDE you use. Just make sure you have the following:
 
 * [a git](https://gitkraken.com/download/windows64) [client](https://windows.github.com/)
-* [Python 3.6-3.7](https://www.python.org/downloads) (select from the Windows x86-64 ones. [The web one](https://python.org/ftp/python/3.7.0/python-3.7.0-amd64-webinstall.exe) is just fine)
+* [Python 3.6-3.8.5](https://www.python.org/downloads) (select from the Windows x86-64 ones. [The web one](https://python.org/ftp/python/3.8.5/python-3.8.5-amd64-webinstall.exe) is just fine)
 
 ### Init:
 Clone the repo and install dependencies:
@@ -37,17 +37,12 @@ If you **have multiple Python versions** installed **and** the 3.6 one is not av
 
 ## Editing tools
 ### Python Framework
-We recommend **PyDev**
+We recommend **VS Code**
 
-1. Download [Eclipse](http://www.eclipse.org/downloads/)
-2. Help --> Install New Software --> Install Package from `http://pydev.org/updates` ([official page](http://pydev.org/manual_101_install.html))
-
-> Prerequirements:  
-* [Java > 7](http://www.java.com/en/download/manual.jsp)
-* [Python 3.x](https://www.python.org/)
+1. Download [VS Code](https://code.visualstudio.com)
+2. Install the Python package
 
 ### AutoHotKey scripts
 Any kind of text editor will do, yet we recommend in descending order:
-
-* [SciTE4AutoHotkey](http://fincs.ahk4.net/scite4ahk/)
-* [Notepad++](https://notepad-plus-plus.org/download) (Lexer can be found [here](http://ahkscript.org/boards/viewtopic.php?f=7&t=50))
+* VS Code is also good for AHK!
+* find an AutoHotkey extension inside.
