@@ -1,9 +1,24 @@
 # Welcome to the a2 wiki!
 
-a2 is the wannabe new [ac'tivAid](http://www.heise.de/ct/projekte/Windows-weitergedacht-ac-tivAid-284115.html)! Still an [Autohotkey](http://ahkscript.org/) script managing and developing framework.<br>
-It's in early development but there are a couple nice things already. 
+a2 is the wannabe new [ac'tivAid](https://web.archive.org/web/https://www.heise.de/ct/artikel/Windows-weitergedacht-ac-tivAid-284115.html)*! Still an [Autohotkey](http://ahkscript.org/) script managing and developing framework.<br>
+It's **still** in development but there are a couple nice things already.
 
-### main goals
+### Want to Try a release?
+
+* Go to the [releases page](https://github.com/ewerybody/a2/releases),
+* expand the **Assets** of the latest one
+* **download** the installer executable & **run** it
+* admire the **Microsoft Defender SmartScreen** popup telling you about "unknown software" ([see more](https://github.com/ewerybody/a2/wiki/Is-the-installer-executable-dangerous%3F))
+* let the installer prepare/unpack
+* hit OK
+* the **a2 UI** should come up.
+   * so far the runtime is not loaded and
+   * there are no packages or modules installed
+   * hit <kbd>Add Source</kbd>
+   * Featured > a2.modules
+   * ...
+
+### development main goals
 1. decoupled ui and runtime
 2. use of latest Autohotkey_L
 3. active open source development
