@@ -3,7 +3,7 @@
 a2 is the wannabe new [ac'tivAid](https://web.archive.org/web/https://www.heise.de/ct/artikel/Windows-weitergedacht-ac-tivAid-284115.html)*! Still an [Autohotkey](http://ahkscript.org/) script managing and developing framework.<br>
 It's **still** in development but there are a couple nice things already.
 
-### Want to Try a release?
+### New here? Want to Try a release?
 Please check out [this wiki page: **How to use a2**](https://github.com/ewerybody/a2/wiki/How-to-use-a2)
 
 * Go to the [releases page](https://github.com/ewerybody/a2/releases),
