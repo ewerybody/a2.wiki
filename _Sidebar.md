@@ -1,4 +1,5 @@
-[[a2 documentation|home]]  
+[[a2 documentation|a2docs]]
+[[How to use a2|How-to-use-a2]]
 [[setting you up|setting you up]]
 
 [a2.modules](https://github.com/ewerybody/a2.modules/wiki)
