@@ -1,3 +1,5 @@
+<kbd>WIP!</kbd>
+
 ## How to get the project
 > a2 is written in Python 3 and Autohotkey. I'll cover how to get a special IDE and how to set up at a later point. For now that should be up to you which Python IDE you use. Just make sure you have the following:
 
