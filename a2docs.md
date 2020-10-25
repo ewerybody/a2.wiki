@@ -4,6 +4,7 @@ a2 is the wannabe new [ac'tivAid](https://web.archive.org/web/https://www.heise.
 It's **still** in development but there are a couple nice things already.
 
 ### Want to Try a release?
+Please check out [this wiki page: **How to use a2**](https://github.com/ewerybody/a2/wiki/How-to-use-a2)
 
 * Go to the [releases page](https://github.com/ewerybody/a2/releases),
 * expand the **Assets** of the latest one
