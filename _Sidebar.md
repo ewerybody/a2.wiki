@@ -1,6 +1,6 @@
 [[a2 documentation|home]]
-[[How to use a2|How-to-use-a2]]
-[[setting you up|setting you up]]
+- [[How to use a2]]
+- [[How to develop a2]]
 
 [a2.modules](https://github.com/ewerybody/a2.modules/wiki)
 
