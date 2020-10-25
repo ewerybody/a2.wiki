@@ -1,4 +1,4 @@
-[[a2 documentation|a2docs]]
+[[a2 documentation|home]]
 [[How to use a2|How-to-use-a2]]
 [[setting you up|setting you up]]
 
