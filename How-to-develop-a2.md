@@ -1,13 +1,27 @@
 <kbd>WIP!</kbd>
 
-## How to get the project
+# Overview
+
+There is multiple parts to this! Developing for a2 can mean any of these things:
+* develop a2 ui
+  - build/use widgets
+  - create elements
+* create modules
+  - host module packages
+  - create module elements
+
+## have a [github](https://github.com) account
+`a2testuser42`
+
+## get the project
 > a2 is written in Python 3 and Autohotkey. I'll cover how to get a special IDE and how to set up at a later point. For now that should be up to you which Python IDE you use. Just make sure you have the following:
 
 * [a git](https://gitkraken.com/download/windows64) [client](https://windows.github.com/)
 * [Python 3.6-3.8.5](https://www.python.org/downloads) (select from the Windows x86-64 ones. [The web one](https://python.org/ftp/python/3.8.5/python-3.8.5-amd64-webinstall.exe) is just fine)
 
 ### Init:
-Clone the repo and install dependencies:
+Clone/Fork the repo and install dependencies:
+https://help.github.com/articles/fork-a-repo
 
 * With GitHub for Windows installed:
 
@@ -20,7 +34,7 @@ git clone https://github.com/ewerybody/a2.git --recursive
 ```
 ### Python Requirements:
 
-On the commandline in your Python 3.6 or 3.7/Scripts folder:
+On the commandline in your Python3/Scripts folder:
 
 ```
 pip install PySide2
