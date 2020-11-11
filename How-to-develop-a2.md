@@ -1,4 +1,4 @@
-<kbd>WIP!</kbd>
+<kbd>WIP!</kbd> see [#2](https://github.com/ewerybody/a2/issues/2), [#127](https://github.com/ewerybody/a2/issues/127), [#151](https://github.com/ewerybody/a2/issues/151)
 
 # Overview
 
