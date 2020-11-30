@@ -23,7 +23,10 @@
   ![](https://i.imgur.com/ABiLK5S.png)
 
 * Set up integration?
+* How to find a2?
+  - By default the location is `C:\Users\{name}\AppData\Local\a2`
 * Pin Taskbar?
+* Check the Tray icon?
 
 ## Get modules
 
