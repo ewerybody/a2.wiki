@@ -13,9 +13,10 @@
 * **Download**, **Save** it, Or **Run** it right away<br>
   ![](https://i.imgur.com/tz8uaOh.png)
 
-* This might pop up this Windows dialog:<br>
-  ![](https://i.imgur.com/arXWJkV.png) ![](https://i.imgur.com/kgvIdbv.png)<br>
-  This is a **known issue** and will hopefully be resolved in the future. [See #186](https://github.com/ewerybody/a2/issues/186)
+* This might pop up this "_Windows protected your PC_" dialog:<br>
+  ![](https://i.imgur.com/HvtN064.png) ![](https://i.imgur.com/gdL2bES.png)<br>
+  This is a **known issue** and will hopefully be resolved in the near future with our own certificate. [See #186](https://github.com/ewerybody/a2/issues/186)<br>
+  So long: please just Press "More Info" and hit "Run anyway"
 
 * OK the installation<br>
   ![](https://i.imgur.com/QFhboeB.png)
