@@ -5,16 +5,16 @@
 * [Create a module](#Create-a-module)
 
 ## Install a2
-* Go to the [**releases page**](https://github.com/ewerybody/a2/releases)
-* Expand the **> Assets** on the top release.
+* Go to the [**latest release**](https://github.com/ewerybody/a2/releases/latest)
+* Expand the **> Assets**.
 * click the **a2_installer...exe** for instance: <br>
-  ![](https://i.imgur.com/yDFkWT7.jpg)
+  ![](https://i.imgur.com/SkQX5dD.png)
 
-* **Download**, Save it<br>
-  ![](https://i.imgur.com/ygFR0Vm.jpg)
+* **Download**, **Save** it, Or **Run** it right away<br>
+  ![](https://i.imgur.com/tz8uaOh.png)
 
-* **Run** the installer. This will pop up this Windows dialog:<br>
-  ![](https://i.imgur.com/bcpMZCs.png) ![](https://i.imgur.com/Q1QMZFD.png)<br>
+* This might pop up this Windows dialog:<br>
+  ![](https://i.imgur.com/arXWJkV.png) ![](https://i.imgur.com/kgvIdbv.png)<br>
   This is a **known issue** and will hopefully be resolved in the future. [See #186](https://github.com/ewerybody/a2/issues/186)
 
 * OK the installation<br>
