@@ -1,4 +1,6 @@
-a2 has GitHub as a featured module hosting platform. There are other means to offer them but with GitHub it's really most convenient. So far there is:
+a2 has **GitHub** as a featured module package hosting platform.\
+There are other means to offer them but with GitHub it's really most convenient. So far there is:
+
 - [x] via GitHub
 - [x] by URL
 - [x] by filesystem
@@ -8,8 +10,16 @@ a2 has GitHub as a featured module hosting platform. There are other means to of
 
 # How does it work?
 
-A "module" in a2 is a directory in 
-
+A "module" in a2 is a directory in a package directory (or module source). The structure is like:
+```
+data
+|_ modules
+   |_ package_1
+      |_ module_a
+      |_ module_b
+   |_ package_2
+      ...
+```
 
 * Keep the `version` attribute in `master`s `a2modsource.json` as it is at first
 * Gather your news info ...
