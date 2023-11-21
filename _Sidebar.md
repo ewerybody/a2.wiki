@@ -13,6 +13,7 @@ developing:
   * [[Button|Button element]]
 * [[Module Packages]]
 * [[Creating Modules|Creating Modules]]
+* [[How to host & release module packages]]
 * [[EditCtrls|EditCtrls]]
 * [[Create New Control Type|Create New Control Type]]
 
