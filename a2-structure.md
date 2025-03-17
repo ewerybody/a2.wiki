@@ -1,11 +1,6 @@
 There is a whole bunch of components that make up a2. Here we'll try to lay them out excessively, arrange and link everything properly.
 
-WIP!
-
-<a href="https://github.com/ewerybody/a2/discussions" target="_blank" class="btn btn-primary mt-3 mr-3 no-underline"><span>Try a2</span> {% octicon "link-external" height:16 %}</a>
-
-<kbd>Command</kbd>+<kbd>B</kbd>
-
+# WIP!
 
 * **data** - user data
 * **lib** - Autohotkey library
